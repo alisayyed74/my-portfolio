@@ -1,0 +1,163 @@
+/* ------------------- Contact Section ------------------- */
+.contact {
+  padding: 4rem 0;
+}
+
+.section__title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--title-color, #222);
+}
+
+.section__subtitle {
+  display: block;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--text-color, #666);
+  font-size: 1rem;
+}
+
+/* ------------------- Container ------------------- */
+.contact__container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.contact__content {
+  background-color: var(--container-color, #fff);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.contact__title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: var(--title-color, #222);
+}
+
+/* ------------------- Contact Info ------------------- */
+.contact__info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact__card {
+  background-color: #f8f9fa;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: 0.3s ease;
+}
+
+.contact__card:hover {
+  background-color: #e9f3ff;
+  transform: translateY(-3px);
+}
+
+.contact__card-icon {
+  font-size: 2rem;
+  color: var(--first-color, #007bff);
+}
+
+.contact__card-title {
+  font-weight: 600;
+  color: var(--title-color, #222);
+}
+
+.contact__card-data {
+  color: var(--text-color, #555);
+  font-size: 0.95rem;
+}
+
+/* ------------------- Form ------------------- */
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.contact__form-div {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact__form-tag {
+  font-size: 0.9rem;
+  color: var(--text-color, #666);
+  margin-bottom: 0.5rem;
+}
+
+.contact__form-input {
+  padding: 0.9rem 1.2rem;
+  border-radius: 0.75rem;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  color: #333;
+  background-color: #fff;
+  transition: border 0.3s ease;
+}
+
+.contact__form-input:focus {
+  border-color: var(--first-color, #007bff);
+}
+
+.contact__form-area textarea {
+  resize: none;
+  height: 150px;
+}
+
+/* ------------------- Send Button ------------------- */
+.button {
+  background-color: var(--first-color, #007bff);
+  color: #fff;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.25);
+}
+
+.button:hover {
+  background-color: var(--first-color-alt, #0056b3);
+  transform: translateY(-2px);
+}
+
+/* ------------------- Responsive ------------------- */
+@media screen and (max-width: 992px) {
+  .contact__container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .contact__content {
+    padding: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .section__title {
+    font-size: 1.6rem;
+  }
+
+  .button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .contact__form-input {
+    font-size: 0.95rem;
+  }
+}

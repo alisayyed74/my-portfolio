@@ -1,0 +1,204 @@
+/* ==================== SERVICES SECTION ==================== */
+.services {
+  padding: 6rem 0 2rem;
+}
+
+/* ===== Titles ===== */
+.section__title {
+  font-size: var(--h1-font-size);
+  text-align: center;
+  color: var(--title-color);
+  margin-bottom: 0.5rem;
+}
+
+.section__subtitle {
+  display: block;
+  font-size: var(--small-font-size);
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--text-color-light);
+}
+
+/* ===== Container ===== */
+.services__container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+/* ===== Each Card ===== */
+.services__content {
+  position: relative;
+  background-color: var(--container-color);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.services__content:hover {
+  transform: translateY(-8px);
+}
+
+.services__icon {
+  font-size: 2rem;
+  display: block;
+  color: var(--title-color);
+  margin-bottom: 1rem;
+}
+
+.services__title {
+  font-size: var(--h3-font-size);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: var(--title-color);
+}
+
+/* ===== Button ===== */
+.services__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 0.5rem;
+  font-size: var(--small-font-size);
+  font-weight: 500;
+  color: var(--title-color);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.services__button:hover {
+  color: var(--first-color);
+}
+
+.services__button-icon {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.services__button:hover .services__button-icon {
+  transform: translateX(5px);
+}
+
+/* ===== Modal ===== */
+.services__modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+}
+
+/* Active Modal */
+.services__modal.active-modal {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Lock body scroll to prevent jump */
+body.active-modal {
+  overflow: hidden;
+}
+
+/* ===== Modal Box ===== */
+.services__modal-content {
+  background-color: var(--container-color);
+  padding: 2.5rem;
+  border-radius: 1.25rem;
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+  text-align: left;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(0);
+  animation: fadeInModal 0.4s ease forwards;
+}
+
+/* Smooth animation */
+@keyframes fadeInModal {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Close Button ===== */
+.services__modal-close {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  font-size: 1.5rem;
+  color: var(--first-color);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.services__modal-close:hover {
+  transform: rotate(90deg);
+}
+
+/* ===== Modal Content ===== */
+.services__modal-title {
+  font-size: var(--h3-font-size);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--title-color);
+}
+
+.services__modal-description {
+  font-size: var(--small-font-size);
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* ===== Modal List ===== */
+.services__modal-services {
+  display: grid;
+  row-gap: 0.75rem;
+}
+
+.services__modal-icon {
+  color: var(--first-color);
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.services__modal-info {
+  display: flex;
+  align-items: center;
+  font-size: var(--small-font-size);
+  color: var(--text-color);
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 1024px) {
+  .services__container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .services__container {
+    grid-template-columns: 1fr;
+  }
+  .services__modal-content {
+    padding: 2rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .services__modal-content {
+    padding: 1.5rem;
+  }
+}

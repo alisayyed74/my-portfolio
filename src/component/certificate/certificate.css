@@ -1,0 +1,141 @@
+.certificate {
+  padding: 5rem 1rem;
+  text-align: center;
+}
+
+.section__title {
+  font-size: 2rem;
+  color: var(--title-color);
+}
+
+.section__subtitle {
+  display: block;
+  font-size: 1rem;
+  color: var(--text-color-light);
+  margin-bottom: 2rem;
+}
+
+.certificate__container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Certificate Card */
+.certificate__card {
+  background: var(--container-color);
+  border-radius: 1rem;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.certificate__card:hover {
+  transform: translateY(-3px);
+}
+
+/* Header */
+.certificate__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.certificate__title-box {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.certificate__logo {
+  width: 28px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.certificate__emoji {
+  font-size: 1.5rem;
+}
+
+.certificate__title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--title-color);
+}
+
+.certificate__icon {
+  font-size: 1.5rem;
+  color: var(--first-color);
+  transition: transform 0.3s;
+}
+
+/* Content (hidden until clicked) */
+.certificate__content {
+  margin-top: 0.8rem;
+  text-align: left;
+  animation: expand 0.3s ease;
+}
+
+@keyframes expand {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.certificate__org {
+  font-size: 1rem;
+  color: var(--first-color);
+  margin-bottom: 0.3rem;
+}
+
+.certificate__desc {
+  font-size: 0.9rem;
+  color: var(--text-color);
+  line-height: 1.5;
+}
+
+.certificate__year {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-color-light);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .certificate__title {
+    font-size: 1rem;
+  }
+
+  .certificate__logo {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .certificate {
+    padding: 4rem 0.5rem;
+  }
+
+  .section__title {
+    font-size: 1.6rem;
+  }
+
+  .certificate__title {
+    font-size: 0.95rem;
+  }
+
+  .certificate__icon {
+    font-size: 1.2rem;
+  }
+}
